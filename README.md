@@ -1,4 +1,4 @@
-# Hoichoi-Subscription-Performance-Drop-off-Analysis
+# OTT-Subscription-Performance-Drop-off-Analysis
 Business Analytics project analyzing subscription performance, user journey drop-offs, conversion rates, payment success, revenue, and retention using Python, MySQL, and Power BI.
 
 # Hoichoi Subscription Performance & Drop-off Analysis
